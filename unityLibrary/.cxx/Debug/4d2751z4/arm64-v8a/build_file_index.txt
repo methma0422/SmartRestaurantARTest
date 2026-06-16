@@ -1,0 +1,2 @@
+E:\HDSE25\MAD\SmartRestaurantAR\unityLibrary\src\main\cpp\CMakeLists.txt
+E:\HDSE25\MAD\SmartRestaurantAR\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
