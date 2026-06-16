@@ -19,9 +19,13 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        flatDir {
+            dirs(file("unityLibrary/libs"))
+        }
     }
 }
 
 rootProject.name = "SmartRestaurantPOS"
 include(":app")
- 
+include(":unityLibrary")
+include(":unityLibrary:xrmanifest.androidlib")
