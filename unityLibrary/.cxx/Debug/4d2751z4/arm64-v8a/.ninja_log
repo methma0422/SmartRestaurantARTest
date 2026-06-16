@@ -1,0 +1,10 @@
+# ninja log v5
+37	79283	8033365601849112	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	df3cf06dd6b77633
+269	79360	8033365602624719	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	6335802139a1c2e4
+800	79366	8033365602741880	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1f6bcc47d264134f
+99	79414	8033365603442638	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	4826f841bb81cc27
+384	79425	8033365603965169	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	fce55c6eb45f7c6c
+239	79844	8033365608376547	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8fed846e9c7f9bf9
+116	80090	8033365611014071	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	978c18277db0dc51
+339	80277	8033365612794058	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	6273b11b6ca77733
+80312	81121	8033365621397988	E:/HDSE25/MAD/SmartRestaurantAR/unityLibrary/build/intermediates/cxx/Debug/4d2751z4/obj/arm64-v8a/libgame.so	5065a7ef940ffea1
